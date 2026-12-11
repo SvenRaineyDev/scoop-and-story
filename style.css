@@ -509,8 +509,17 @@ border-radius: 20px;*/
   }
 
   .flavor-grid {
-    grid-template-columns: repeat(2, 1fr);
-    max-width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .flavor-card {
+    padding: 12px;
+  }
+
+  .flavor-card h3 {
+    font-size: 18px;
+    overflow-wrap: anywhere;
   }
 
   .flavor-card h3 {
