@@ -19,6 +19,7 @@ justify-content: space-between;
 align-items: center;
 padding: 30px;
 background-color: #fffdf7;
+background-image: linear-gradient(to top, #d9efdf, #bfe3cc);
 
 }
 
@@ -64,7 +65,7 @@ background: transparent;
 .hero {
 min-height: 420px;
 padding: 40px 7%;
-background-color: #ffeb9a;
+background-image: linear-gradient(to bottom, #fff7d6 0%, #ffeb9a 100%);
 overflow: hidden;
 border-top: 18px solid #a7dfbb;
 
@@ -137,7 +138,13 @@ margin: 0 auto;
 
 .flavors {
 padding: 30px 7% 60px;
-background-color: #fff4cf;
+background-image: linear-gradient(to bottom, #fffdf7, #f7ebd9);
+background-image: linear-gradient(
+  135deg,
+  #f8c4d0 0%,
+  #ffe1d6 55%,
+  #ffeb9a 100%
+);
 }
 
 .flavor-grid {
@@ -264,6 +271,7 @@ margin-left: 12px;
 .toppings {
 text-align: center;
 background-color: #a7dfbb;
+background-image: linear-gradient(to bottom, #cdebd7, #eaf7ef);
 padding: 30px 0 0;
 
 border-top: 6px solid #f9d6dc;
@@ -377,6 +385,7 @@ margin-top: 8px;
  display: flex;
  flex-direction: column;
  background-color: #fffdf7;
+ background-image: linear-gradient(to bottom, #fffdf7, #fff1d6);
  border: 4px solid #a7dfbb;
  border-radius: 20px;
  padding: 30px 24px;
@@ -404,6 +413,8 @@ margin-top: 8px;
 
 .gift-cards {
  background-color: #ffeb9a;
+ background-image: linear-gradient(to bottom, #fff5f6, #f9dce3);
+ background-image: linear-gradient(to bottom, #fff1d6, #ffeb9a);
  padding: 60px 7%;
  text-align: center;
  border-top: 6px solid #a7dfbb;
@@ -428,7 +439,7 @@ margin-top: 8px;
 }
 
 .visit {
- background-color: #a7dfbb;
+ background-image: linear-gradient(to bottom, #cdebd7, #eaf7ef);
  padding: 60px 7%;
  text-align: center;
  border-top: 6px solid #f9d6dc;
