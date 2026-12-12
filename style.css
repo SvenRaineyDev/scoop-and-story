@@ -1,3 +1,7 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@100..1000&display=swap");
+
 * {
   box-sizing: border-box;
 }
@@ -16,16 +20,19 @@ nav {
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
-  padding: 30px;
-  background-color: #fffdf7;
-  background-image: linear-gradient(to top, #d9efdf, #bfe3cc);
+  padding: 15px 30px;
+  background-image: linear-gradient(to top, #fff0e3, #fffdf7);
+  border-bottom: solid 2px #e8b3a5;
 }
 
 .name {
-  font-family: "Fraunces", Georgia, serif;
-  font-size: 30px;
-  color: #d31324;
-  font-weight: 900;
+  width: 180px;
+}
+
+.name img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 a:focus-visible,
@@ -36,18 +43,32 @@ button:focus-visible {
 
 .links {
   display: flex;
-  gap: 20px;
+  gap: 40px;
 }
 
 .links a {
   text-decoration: none;
-  color: #2b110c;
-  font-weight: 800;
-  transition: color 0.2s ease;
+  color: #d31324;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  position: relative;
 }
 
-.links a:hover {
-  color: #d31324;
+.links a::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  height: 2px;
+  width: 0%;
+  background-color: #d31324;
+  transition: width 0.3s ease;
+}
+
+.links a:hover::after {
+  width: 100%;
 }
 
 .hamburger {
@@ -61,75 +82,181 @@ button:focus-visible {
 
 .hero {
   min-height: 420px;
-  padding: 40px 7%;
-  background-image: linear-gradient(to bottom, #fff7d6 0%, #ffeb9a 100%);
+  padding: 0 0 0 7%;
+  background-image: linear-gradient(to bottom, #fff7ed 0%, #ffe8d6 100%);
   overflow: hidden;
-  border-top: 4px solid #a7dfbb;
-
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
-  gap: 40px;
+  gap: 0px;
+  position: relative;
+  overflow: visible;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  bottom: -40px;
+  left: 0;
+  width: 100%;
+  height: 40px;
+  background-image: url("./assets/scalloped-awning-fixed.svg");
+  background-repeat: repeat-x;
+  background-size: auto 100%;
+  background-position: left bottom;
+  z-index: 5;
 }
 
 .hero-text {
-  padding-bottom: 40px;
+  text-align: center;
+  padding: 30px 20px;
 }
 
 .hero-text h1 {
   font-family: "Fraunces", Georgia, serif;
+  font-weight: 300;
+  font-style: italic;
+  font-size: clamp(42px, 5.5vw, 85px);
+  line-height: 1.05;
+  letter-spacing: -2px;
+  color: #d31324;
+  margin: 0 0 15px;
+}
+
+.hero-heading svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hero-heading text {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 72px;
   font-weight: 900;
-  font-size: clamp(42px, 5vw, 72px);
-  line-height: 1;
-  letter-spacing: -1px;
-  color: #2b110c;
-  margin: 0 0 25px;
-  text-shadow: 2px 3px 4px rgba(43, 17, 12, 0.15);
-  max-width: none;
+  font-style: italic;
+  fill: #d31324;
 }
 
 .hero-text p {
-  font-size: 20px;
-  line-height: 1.5;
-  margin: 0 0 40px;
-  max-width: 600px;
+  font-family: "Fraunces", Georgia, serif;
+  font-style: italic;
+  font-weight: 300;
+  font-size: 24px;
+  line-height: 1.4;
+  margin: 0 auto 30px;
+  max-width: 520px;
 }
 
-.hero-text a {
+.hero__buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.hero__buttons a {
   display: inline-block;
   padding: 14px 26px;
-  color: white;
   background-color: #d31324;
+  color: white;
+  border: 2px solid #d31324;
   border-radius: 30px;
   text-decoration: none;
-  font-size: 20px;
-  text-shadow: 2px 3px 4px rgba(43, 17, 12, 0.15);
-  box-shadow: 0px 4px 12px rgba(43, 17, 12, 0.2);
-  transition:
-    background-color 0.2s ease,
-    transform 0.2s ease;
+  font-size: 18px;
+  font-weight: 600;
+  transition: all 0.2s ease;
 }
 
-.hero-text a:hover {
+.hero__buttons a:hover {
   background-color: #ad1020;
   transform: translateY(-2px);
 }
 
-.hero-image {
-  background: radial-gradient(
-    ellipse,
-    #f9d6dc 0%,
-    #f9d6dc 40%,
-    transparent 70%
-  );
+.hero__buttons .visit-btn {
+  background-color: transparent;
+  color: #d31324;
+  border: 2px solid #d31324;
+  box-shadow: none;
+  text-shadow: none;
 }
 
-.hero-image img {
+.hero__buttons .visit-btn:hover {
+  background-color: #d31324;
+  color: white;
+}
+
+.hero__info {
+  margin-top: 30px;
+  border-top: 1px solid #dfbca9;
+  padding-top: 20px;
+}
+.hero__info p {
+  font-family: "DM Sans", sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  margin: 0 auto 10px auto;
+}
+
+.hero__info a {
+  color: #d31324;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  margin-top: 15px;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.hero__info a:hover {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.hero__info a::after {
+  content: "→";
+  margin-left: 0px;
+}
+
+.hero__icon {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+  color: #d31324;
+  vertical-align: -4px;
+}
+
+.hero-image {
+  position: relative;
+  align-self: stretch;
+}
+
+.hero__seal {
+  position: absolute;
+  top: 5%;
+  left: 200px;
+  width: 220px;
+  height: 220px;
+  background-color: #fff7ed;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 80%;
+}
+
+.hero-image > img {
   display: block;
   width: 100%;
   max-width: none;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
   margin: 0 auto;
+
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 60%);
+
+  mask-image: linear-gradient(to right, transparent 0%, black 60%);
 }
 
 .flavors {

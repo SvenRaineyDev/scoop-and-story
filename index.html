@@ -1,164 +1,231 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
-  <title>Scoop & Story</title>
-</head>
-<body>
-  
-<header>
-<nav>
-  <div class="name">Scoop & Story</div>
-  <div class="links">
-    <a href="#home">Home</a>
-    <a href="#flavors">Flavors</a>
-    <a href="#toppings">Toppings</a>
-    <a href="#beverages">Beverages</a>
-    <a href="#gift-cards">Gift Cards</a>
-    <a href="#visit">Visit Us</a>
-  </div>
-<button class="hamburger" aria-label="Open menu">☰</button>
-</nav>
-</header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Scoop & Story</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="name">
+          <img
+            src="./assets/Scoop & Story Ice Cream Logo.png"
+            alt="Scoop & Story Ice Cream Parlor"
+          />
+        </div>
 
-<section class="hero" id="home">
-<div class="hero-text">
-<h1>A little joy in every scoop!</h1>
-<p>Small-batch ice cream, made with real ingredients and a whole lot of happiness.</p>
-<a href="#flavors">Explore flavors</a>
-</div>
+        <div class="links">
+          <a href="#home">Home</a>
+          <a href="#flavors">Flavors</a>
+          <a href="#toppings">Toppings</a>
+          <a href="#beverages">Beverages</a>
+          <a href="#gift-cards">Gift Cards</a>
+          <a href="#visit">Visit Us</a>
+        </div>
+        <button class="hamburger" aria-label="Open menu">☰</button>
+      </nav>
+    </header>
 
-<div class="hero-image">
-<img
-  src="./assets/Upright rainbow-sprinkled ice cream trio.png"
-  alt="Three ice cream cones with sprinkles"
->
-</div>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1 class="hero-heading">
+          <img src="./assets/scoop-story-headline-clean.svg" />
+        </h1>
+        <p>
+          Handcrafted ice cream, unforgettable flavors, and a little happiness
+          in every bite.
+        </p>
 
+        <div class="hero__buttons">
+          <a href="#flavors">Expore Our Flavors</a>
+          <a href="#visit" class="visit-btn">Visit Us</a>
+        </div>
+        <div class="hero__info">
+          <p>
+            <span class="hero__icon"
+              ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2a8 8 0 0 0-8 8c0 6 8 12 8 12s8-6 8-12a8 8 0 0 0-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"
+                />
+              </svg> </span
+            >24 Strawberry Lane · New Haven, CT
+          </p>
+          <p>
+            <span class="hero__icon"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg> </span
+            >Open Daily · 12 PM – 9 PM
+          </p>
+          <a href="#visit">Get Directions</a>
+        </div>
+      </div>
 
-</section>
+      <div class="hero-image">
+        <img
+          src="./assets/Strawberry Ice Cream Shopfront.png"
+          alt="Three ice cream cones with sprinkles"
+        />
+        <div class="hero__seal">
+          <img src="./assets/handcrafted-daily.svg" alt="Handcrafted Daily" />
+        </div>
+      </div>
+    </section>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Fraunces:opsz,wght@9..144,800;9..144,900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Fraunces:opsz,wght@9..144,800;9..144,900&display=swap"
+      rel="stylesheet"
+    />
 
+    <section class="flavors" id="flavors">
+      <h2>Our favorite flavors</h2>
+      <div class="flavor-grid">
+        <div class="flavor-card">
+          <h3>Very Berry Strawberry</h3>
+          <img
+            src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019cc1f6-d89c-7128-9d58-aa85a84d1ba8/multimedia/categories.3197b760-a63b-4b2e-b0a7-0c39a4bec854.images/921777b4-52ed-436d-bd65-f9336442f20b.png"
+          />
+        </div>
+        <div class="flavor-card">
+          <h3>Chocolate Chip Cheesecake</h3>
+          <img
+            src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019cc1f6-d89c-7128-9d58-aa85a84d1ba8/multimedia/categories.7d19f810-e869-43ca-a33e-d377eece5d67.images/a736b046-f10c-4126-9004-fe74ae4ff2dc.png"
+          />
+        </div>
+        <div class="flavor-card">
+          <h3>Icing on the Cake</h3>
+          <img
+            src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019cc1f6-d89c-7128-9d58-aa85a84d1ba8/multimedia/categories.03b1f8c4-4628-417f-8ce1-eddf695998cb.images/1f8fa52d-a410-49a4-b896-470cdcfc56f2.png"
+          />
+        </div>
+        <div class="flavor-card">
+          <h3>German Chocolate Cake</h3>
+          <img
+            src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019e7563-1130-700a-bfcb-33b76f3477e5/multimedia/categories.5fa4e811-9715-49c3-a1db-020c1f994d7f.images/235ca7fd-6b45-431c-b892-f2023b475efa.png"
+          />
+        </div>
+        <div class="flavor-card">
+          <h3>Pumpkin Cheesecake</h3>
+          <img
+            src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019e7563-1130-700a-bfcb-33b76f3477e5/multimedia/categories.2d609c16-0523-4fce-81da-9d4cd8089e23.images/6210378d-07cc-44a0-8ad1-f4b6c10d9c95.png"
+          />
+        </div>
+        <div class="flavor-card">
+          <h3>America's Birthday Cake</h3>
+          <img
+            src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019e7563-1130-700a-bfcb-33b76f3477e5/multimedia/categories.3076acb4-97de-4abf-9bca-bc038ea6f08d.images/d730bdde-3238-4a4f-8eeb-08a1eca2e521.png"
+          />
+        </div>
+        <div class="flavor-card">
+          <h3>Baseball Nut</h3>
+          <img
+            src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019cc1f6-d89c-7128-9d58-aa85a84d1ba8/multimedia/categories.59c7113d-4f2a-41a8-8aa7-10d9516c6dd6.images/cb19f90c-5c71-4fab-8571-d486fceeab45.png"
+          />
+        </div>
+        <div class="flavor-card">
+          <h3>Beach Day</h3>
+          <img
+            src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019d73e3-5d84-748a-a140-2603a1054bb8/multimedia/categories.fc3d7148-611c-4b42-bb06-22286d56cea3.images/ef922d31-199a-42cb-9605-f1368056e352.png"
+          />
+        </div>
+        <div class="flavor-card">
+          <h3>Brownie Batter</h3>
+          <img
+            src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019e7563-1130-700a-bfcb-33b76f3477e5/multimedia/categories.d81cc7dd-bae9-432e-96ee-0491037454d3.images/9b89da83-c804-4fc0-98af-19b6c16ff487.png"
+          />
+        </div>
+        <div class="flavor-card">
+          <h3>Cherries Jubilee</h3>
+          <img
+            src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019cc1f6-d89c-7128-9d58-aa85a84d1ba8/multimedia/categories.b1d297aa-9e5a-4dc4-8862-86433d5fc865.images/45af1125-528e-40ae-ae49-1ccea7ce17db.png"
+          />
+        </div>
+        <div class="flavor-card">
+          <h3>Chocolate Chip Cookie Dough</h3>
+          <img
+            src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019cc1f6-d89c-7128-9d58-aa85a84d1ba8/multimedia/categories.86b0b6e0-0582-49e2-b3dc-25407048b5b1.images/49c23d9d-1fae-4220-bfc7-7e61b7d5ee4d.png"
+          />
+        </div>
+        <div class="flavor-card">
+          <h3>Chocolate Mousse Royale</h3>
+          <img
+            src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019cc1f6-d89c-7128-9d58-aa85a84d1ba8/multimedia/categories.5565c62a-b1aa-4cbe-bc65-af3a94c2bc65.images/a6791611-9f7b-4fcd-9bd0-3026f5b5592b.png"
+          />
+        </div>
+      </div>
+    </section>
+    <section class="toppings" id="toppings">
+      <h2>Make it your own</h2>
+      <p>
+        Finish your scoop with your favorite toppings to make your creation
+        truly special!
+      </p>
+      <div class="toppings-banner">
+        <ul class="topping-list">
+          <li>Rainbow Sprinkles</li>
+          <li>Chocolate Sprinkles</li>
+          <li>Chocolate Chips</li>
+          <li>Cookie Crumbs</li>
+          <li>Cookie Dough Bites</li>
+          <li>Brownie Bites</li>
+          <li>Chopped Peanuts</li>
+          <li>Toasted Coconut</li>
+          <li>Hot Fudge</li>
+          <li>Caramel Sauce</li>
+          <li>Whipped Cream</li>
+          <li>Maraschino Cherries</li>
+        </ul>
+      </div>
+    </section>
 
+    <section class="beverages" id="beverages">
+      <h2>Something to sip</h2>
+      <p>The perfect comapnion to your favorite scoop</p>
 
-<section class="flavors" id="flavors">
-<h2>Our favorite flavors</h2>
-<div class="flavor-grid">
- <div class="flavor-card">
-   <h3>Very Berry Strawberry</h3>
-   <img src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019cc1f6-d89c-7128-9d58-aa85a84d1ba8/multimedia/categories.3197b760-a63b-4b2e-b0a7-0c39a4bec854.images/921777b4-52ed-436d-bd65-f9336442f20b.png">
- </div>
-<div class="flavor-card">
-   <h3>Chocolate Chip Cheesecake</h3>
-   <img src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019cc1f6-d89c-7128-9d58-aa85a84d1ba8/multimedia/categories.7d19f810-e869-43ca-a33e-d377eece5d67.images/a736b046-f10c-4126-9004-fe74ae4ff2dc.png">
- </div>
-  <div class="flavor-card">
-   <h3>Icing on the Cake</h3>
-   <img src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019cc1f6-d89c-7128-9d58-aa85a84d1ba8/multimedia/categories.03b1f8c4-4628-417f-8ce1-eddf695998cb.images/1f8fa52d-a410-49a4-b896-470cdcfc56f2.png">
- </div>
-  <div class="flavor-card">
-   <h3>German Chocolate Cake</h3>
-   <img src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019e7563-1130-700a-bfcb-33b76f3477e5/multimedia/categories.5fa4e811-9715-49c3-a1db-020c1f994d7f.images/235ca7fd-6b45-431c-b892-f2023b475efa.png">
- </div>
-      <div class="flavor-card">
-   <h3>Pumpkin Cheesecake</h3>
-   <img src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019e7563-1130-700a-bfcb-33b76f3477e5/multimedia/categories.2d609c16-0523-4fce-81da-9d4cd8089e23.images/6210378d-07cc-44a0-8ad1-f4b6c10d9c95.png">
- </div>
-  <div class="flavor-card">
-   <h3> America's Birthday Cake</h3>
-   <img src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019e7563-1130-700a-bfcb-33b76f3477e5/multimedia/categories.3076acb4-97de-4abf-9bca-bc038ea6f08d.images/d730bdde-3238-4a4f-8eeb-08a1eca2e521.png">
- </div>
-      <div class="flavor-card">
-   <h3> Baseball Nut</h3>
-   <img src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019cc1f6-d89c-7128-9d58-aa85a84d1ba8/multimedia/categories.59c7113d-4f2a-41a8-8aa7-10d9516c6dd6.images/cb19f90c-5c71-4fab-8571-d486fceeab45.png">
- </div>
-      <div class="flavor-card">
-   <h3> Beach Day</h3>
-   <img src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019d73e3-5d84-748a-a140-2603a1054bb8/multimedia/categories.fc3d7148-611c-4b42-bb06-22286d56cea3.images/ef922d31-199a-42cb-9605-f1368056e352.png">
- </div>
-      <div class="flavor-card">
-   <h3> Brownie Batter</h3>
-   <img src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019e7563-1130-700a-bfcb-33b76f3477e5/multimedia/categories.d81cc7dd-bae9-432e-96ee-0491037454d3.images/9b89da83-c804-4fc0-98af-19b6c16ff487.png">
- </div>
-      <div class="flavor-card">
-   <h3> Cherries Jubilee</h3>
-   <img src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019cc1f6-d89c-7128-9d58-aa85a84d1ba8/multimedia/categories.b1d297aa-9e5a-4dc4-8862-86433d5fc865.images/45af1125-528e-40ae-ae49-1ccea7ce17db.png">
- </div>
-      <div class="flavor-card">
-   <h3> Chocolate Chip Cookie Dough</h3>
-   <img src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019cc1f6-d89c-7128-9d58-aa85a84d1ba8/multimedia/categories.86b0b6e0-0582-49e2-b3dc-25407048b5b1.images/49c23d9d-1fae-4220-bfc7-7e61b7d5ee4d.png">
- </div>
-      <div class="flavor-card">
-   <h3> Chocolate Mousse Royale</h3>
-   <img src="https://decorator.tce.tillster.com/tenants/c95b9ebd-d6ba-4d16-97e0-374dc5fd998c/entities/019cc1f6-d89c-7128-9d58-aa85a84d1ba8/multimedia/categories.5565c62a-b1aa-4cbe-bc65-af3a94c2bc65.images/a6791611-9f7b-4fcd-9bd0-3026f5b5592b.png">
- </div>
-</div>
-</section>
- <section class="toppings" id="toppings">
-<h2>Make it your own</h2>
-<p>Finish your scoop with your favorite toppings to make your creation truly special!</p>
-<div class="toppings-banner">
- <ul class="topping-list">
-   <li> Rainbow Sprinkles</li>
-     <li>Chocolate Sprinkles</li>
-<li>Chocolate Chips</li>
-<li>Cookie Crumbs</li>
-<li>Cookie Dough Bites</li>
-<li>Brownie Bites</li>
-<li>Chopped Peanuts</li>
-<li>Toasted Coconut</li>
-<li>Hot Fudge</li>
-<li>Caramel Sauce</li>
-<li>Whipped Cream</li>
-<li>Maraschino Cherries</li>
-</ul>
+      <div class="beverage-grid">
+        <div class="beverage-card">
+          <h3>Classic Milkshake</h3>
+          <p>Your favorite flavor, blended into a creamy shake.</p>
+          <span>$6.50</span>
+        </div>
 
-</div>
+        <div class="beverage-card">
+          <h3>Root Beer Floats</h3>
+          <p>Cold root beer topped with vanilla ice cream.</p>
+          <span>$4.50</span>
+        </div>
 
-<section class="beverages" id="beverages">
- <h2>Something to sip</h2>
- <p>The perfect comapnion to your favorite scoop</p>
+        <div class="beverage-card">
+          <h3>Fresh Lemonade</h3>
+          <p>A refreshing splash of sweet and tangy lemon.</p>
+          <span>$2.50</span>
+        </div>
+      </div>
+    </section>
 
-<div class="beverage-grid">
- <div class="beverage-card">
-   <h3>Classic Milkshake</h3>
-   <p>Your favorite flavor, blended into a creamy shake.</p>
-   <span>$6.50</span>
- </div>
+    <section class="gift-cards" id="gift-cards">
+      <h2>Give a little joy</h2>
+      <p>Treat someone special to their favorite scoop.</p>
+      <p>Gift cards are available in-store, starting at $10.</p>
+    </section>
 
- <div class="beverage-card">
-   <h3>Root Beer Floats</h3>
-   <p>Cold root beer topped with vanilla ice cream.</p>
-   <span>$4.50</span>
- </div>
-
- <div class="beverage-card">
-   <h3>Fresh Lemonade</h3>
-   <p>A refreshing splash of sweet and tangy lemon.</p>
-   <span>$2.50</span>
- </div>
-</div>
-</section>
-
-<section class="gift-cards" id="gift-cards">
- <h2>Give a little joy</h2>
- <p>Treat someone special to their favorite scoop.</p>
- <p>Gift cards are available in-store, starting at $10.</p>
-</section>
-
-<section class="visit" id="visit">
- <h2>Come for a scoop. Stay for a smile.</h2>
- <p>123 Main Street · New Haven, CT</p>
- <p>Tuesday–Sunday: Noon–9 PM · Closed Mondays</p>
- <p>A fictional shop created for a portfolio project.</p>
-</section>
-
-
-
-</body>
+    <section class="visit" id="visit">
+      <h2>Come for a scoop. Stay for a smile.</h2>
+      <p>123 Main Street · New Haven, CT</p>
+      <p>Tuesday–Sunday: Noon–9 PM · Closed Mondays</p>
+      <p>A fictional shop created for a portfolio project.</p>
+    </section>
+  </body>
 </html>
