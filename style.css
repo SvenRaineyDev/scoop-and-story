@@ -20,7 +20,7 @@ nav {
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
-  padding: 15px 30px;
+  padding: 6px 30px;
   background-image: linear-gradient(to top, #fff0e3, #fffdf7);
   border-bottom: solid 2px #e8b3a5;
 }
@@ -83,7 +83,12 @@ button:focus-visible {
 .hero {
   min-height: 420px;
   padding: 0 0 0 7%;
-  background-image: linear-gradient(to bottom, #fff7ed 0%, #ffe8d6 100%);
+  background-image: linear-gradient(
+    to bottom,
+    #fff7ed 0%,
+    #fce2ce 50%,
+    #f3c4ad 100%
+  );
   overflow: hidden;
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -91,6 +96,17 @@ button:focus-visible {
   gap: 0px;
   position: relative;
   overflow: visible;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("./assets/fruit-wallpaper.png");
+  background-size: 300px auto;
+  opacity: 12%;
+  -webkit-mask-image: linear-gradient(to right, black 0%, transparent 65%);
+  mask-image: linear-gradient(to right, black 0%, transparent 80%);
 }
 
 .hero::after {
@@ -109,7 +125,7 @@ button:focus-visible {
 
 .hero-text {
   text-align: center;
-  padding: 30px 20px;
+  padding: 10px 20px 60px;
 }
 
 .hero-text h1 {
@@ -120,13 +136,34 @@ button:focus-visible {
   line-height: 1.05;
   letter-spacing: -2px;
   color: #d31324;
-  margin: 0 0 15px;
+  margin: 0 0 5px;
 }
 
-.hero-heading svg {
+.hero-heading img {
   display: block;
   width: 100%;
   height: auto;
+}
+.hero-heading {
+  width: 80%;
+}
+
+.flourish--right {
+  transform: scaleX(-1);
+}
+
+.hero__heading {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.flourish {
+  width: 12%;
+  max-width: 100px;
+  height: auto;
+  opacity: 80%;
 }
 
 .hero-heading text {
@@ -141,7 +178,7 @@ button:focus-visible {
   font-family: "Fraunces", Georgia, serif;
   font-style: italic;
   font-weight: 300;
-  font-size: 24px;
+  font-size: 20px;
   line-height: 1.4;
   margin: 0 auto 30px;
   max-width: 520px;
@@ -189,6 +226,11 @@ button:focus-visible {
   margin-top: 30px;
   border-top: 1px solid #dfbca9;
   padding-top: 20px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
 }
 .hero__info p {
   font-family: "DM Sans", sans-serif;
@@ -243,7 +285,7 @@ button:focus-visible {
   display: flex;
   justify-content: center;
   align-items: center;
-  opacity: 80%;
+  opacity: 85%;
 }
 
 .hero-image > img {
@@ -258,6 +300,35 @@ button:focus-visible {
 
   mask-image: linear-gradient(to right, transparent 0%, black 60%);
 }
+
+.hero__strawberry {
+  position: relative;
+  bottom: 200px;
+  left: -100px;
+}
+
+.hero__strawberry img {
+  width: 200px;
+  height: auto;
+}
+
+.hero__cherries {
+}
+
+.hero__cherries img {
+  width: 110px;
+  height: auto;
+  opacity: 65%;
+}
+.hero__strawberry,
+.hero__cherries {
+  display: none;
+}
+/* 
+
+FLAVOR SECTION
+
+*/
 
 .flavors {
   padding: 30px 7% 60px;
