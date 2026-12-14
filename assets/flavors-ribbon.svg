@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 100" width="800" height="100">
+  <title>Twelve handcrafted flavors, each with its own delicious story.</title>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#fff6e7"/>
+      <stop offset="1" stop-color="#f7d6ae"/>
+    </linearGradient>
+    <linearGradient id="fold">
+      <stop stop-color="#f7d6ae"/>
+      <stop offset="1" stop-color="#d58261"/>
+    </linearGradient>
+    <path id="lettering" d="M72 59Q400 20 728 59"/>
+  </defs>
+  <g stroke="#a92b26" stroke-width="1.7" stroke-linejoin="round">
+    <path fill="url(#paper)" d="M73 29 9 42l19 20L13 89l65-12ZM727 29l64 13-19 20 15 27-65-12Z"/>
+    <path fill="url(#fold)" d="M54 31q18-13 36-4v52q-18 9-35 3ZM746 31q-18-13-36-4v52q18 9 35 3Z"/>
+    <path fill="url(#paper)" d="M55 31Q400-22 745 31l-6 51Q400 32 61 82Z"/>
+  </g>
+  <g fill="none" stroke="#c85445" stroke-width="1">
+    <path d="M60 37Q400-14 740 37M65 76Q400 27 735 76"/>
+    <path d="m16 45 38-8M19 83l36-8m729-30-38-8m35 46-36-8"/>
+  </g>
+  <text fill="#8b1518" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" text-anchor="middle"><textPath href="#lettering" startOffset="50%">Twelve handcrafted flavors, each with its own delicious story.</textPath></text>
+</svg>

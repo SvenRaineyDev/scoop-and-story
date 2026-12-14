@@ -21,7 +21,12 @@ nav {
   justify-content: space-between;
   align-items: center;
   padding: 6px 30px;
-  background-image: linear-gradient(to top, #fff0e3, #fffdf7);
+  background-image: linear-gradient(
+    110deg,
+    #f9dbe3 0%,
+    #fff0e7 50%,
+    #f9dbe3 100%
+  );
   border-bottom: solid 2px #e8b3a5;
 }
 
@@ -125,7 +130,7 @@ button:focus-visible {
 
 .hero-text {
   text-align: center;
-  padding: 10px 20px 60px;
+  padding: 10px 20px 20px;
 }
 
 .hero-text h1 {
@@ -332,28 +337,134 @@ FLAVOR SECTION
 
 .flavors {
   padding: 30px 7% 60px;
-  background-image: linear-gradient(to bottom, #fffdf7, #f7ebd9);
-  background-image: linear-gradient(
-    135deg,
-    #f8c4d0 0%,
-    #ffe1d6 55%,
-    #ffeb9a 100%
-  );
+  background-image:
+    radial-gradient(ellipse 46% 26% at 50% 21%, #fff1db 0%, transparent 78%),
+    linear-gradient(155deg, #f2bfcd 0%, #f7cfcb 48%, #f9dfa9 100%);
+}
+
+.flavors-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(4px, 1vw, 12px);
+  margin-bottom: -120px;
+  margin-top: 28px;
+  gap: 44px;
+}
+
+#flavors .flavors-heading > h2 {
+  font-size: 64px;
+  letter-spacing: 0.08em;
+  position: relative;
+  top: -52px;
+}
+
+.flavors-heading img {
+  width: 300px;
+  height: auto;
+  opacity: 90%;
+}
+
+.flavors-heading > img:first-child {
+  transform: translateX(34px);
+}
+
+@media (min-width: 900px) {
+  .flavors-heading img {
+    width: 230px;
+    max-width: none;
+    flex-shrink: 0;
+  }
+}
+@media (min-width: 1200px) {
+  .flavors-heading {
+    gap: 36px;
+  }
+
+  .flavors-heading img {
+    width: 400px;
+  }
+}
+
+.flavors-ribbon {
+  display: block;
+  width: min(100%, 800px);
+  height: auto;
+  margin: 0 auto 60px;
 }
 
 .flavor-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 28px;
+  gap: 6px;
 }
 
 .flavor-card {
-  background-color: #fffdf7;
   padding: 20px;
   border-radius: 20px;
-  border: 4px solid #a7dfbb;
   box-shadow: 0 4px 12px rgba(43, 17, 12, 0.1);
   transition: transform 0.2s ease;
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 255, 255, 0.65),
+    0 4px 12px rgba(43, 17, 12, 0.1);
+  display: grid;
+  grid-template-columns: minmax(0, 40fr) minmax(0, 60fr);
+  align-items: center;
+  position: relative;
+  isolation: isolate;
+  filter: drop-shadow(0 2px 2px rgba(75, 37, 31, 0.14));
+}
+
+.flavor-card::after {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 28% 46% at 68% 50%,
+    rgba(255, 255, 255, 0.6),
+    transparent 100%
+  );
+}
+
+.flavor-card--pink {
+  background: url("./assets/flavor-frame-rose.svg") center / 100% 100% no-repeat;
+  border: none;
+  box-shadow: none;
+  border: transparent;
+  box-shadow: none;
+}
+
+.flavor-card--sage,
+.flavor-card--lavender,
+.flavor-card--gold,
+.flavor-card--blue {
+  background-position: center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  border: none;
+  box-shadow: none;
+}
+
+.flavor-card--sage {
+  background-image: url("./assets/flavor-frame-sage.svg");
+}
+
+.flavor-card--lavender {
+  background-image: url("./assets/flavor-frame-lavender.svg");
+}
+
+.flavor-card--gold {
+  background-image: url("./assets/flavor-frame-gold.svg");
+}
+
+.flavor-card--blue {
+  background-image: url("./assets/flavor-frame-blue.svg");
+}
+
+.flavor-card--butterscotch {
+  grid-template-columns: minmax(0, 45fr) minmax(0, 55fr);
 }
 
 @media (hover: hover) {
@@ -365,25 +476,23 @@ FLAVOR SECTION
 .flavor-card img {
   display: block;
   width: 100%;
-  height: 280px;
+  height: auto;
   object-fit: contain;
 }
 .flavor-card h3 {
   font-family: "Fraunces", Georgia, serif;
-  font-size: 22px;
+  color: #8b1518;
+  font-size: 26px;
   text-align: center;
   position: relative;
   margin: 0 0 26px;
-
+  font-style: italic;
   line-height: 1.2;
-  min-height: 76px;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 10px;
   border-radius: 12px;
   border: none;
-  background-color: #f9d6dc;
 }
 
 .flavor-card h3::after {
@@ -391,18 +500,18 @@ FLAVOR SECTION
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
-  bottom: -10px;
+  bottom: -20px;
   width: 60px;
-  height: 3px;
-  background-color: #d31324;
-  border-radius: 2px;
+  height: 10px;
+
+  background: url("./assets/flavor-flourish.svg") center / contain no-repeat;
 }
 
 .flavors h2,
 .toppings h2 {
-  font-family: "Fraunces", Georgia, serif;
-  font-weight: 900;
-  font-size: 40px;
+  font-family: DM Serif Display;
+  font-weight: 400;
+  font-size: 54px;
   color: #2b110c;
   margin: 0 0 32px;
   text-align: center;
@@ -412,6 +521,11 @@ FLAVOR SECTION
 .toppings h2 {
   font-size: 48px;
 }
+
+.flavors h2 {
+  margin-top: 40px;
+}
+
 .toppings h2 {
   /*background-color: #fffdf7;*/
   color: #2b110c;
@@ -744,10 +858,6 @@ border-radius: 20px;*/
     object-fit: cover;
   }
 }
-.toppings h2,
-.flavors h2 {
-  font-size: 26px;
-}
 
 .flavors h2::before,
 .flavors h2::after {
@@ -760,13 +870,6 @@ border-radius: 20px;*/
 
 .flavors h2::after {
   margin-left: 6px;
-}
-
-@media (min-width: 601px) {
-  .flavors h2,
-  .toppings h2 {
-    font-size: 48px;
-  }
 }
 
 .flavors h2::before,

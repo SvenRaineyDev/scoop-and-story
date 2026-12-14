@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 10" width="60" height="10">
+  <g fill="none" stroke="#8b1518" stroke-width="1" stroke-linecap="round">
+    <path id="wing" d="M1 5.4C8 3.2 16 2.1 21 3.1c2.2.4 4.3 1.6 3.5 2.6-.6.7-1.8.5-2.4-.1"/>
+    <use href="#wing" transform="translate(60 0) scale(-1 1)"/>
+  </g>
+  <path fill="#8b1518" d="M30 1c1.2 1.8 2.2 3 3.6 4-1.4 1-2.4 2.2-3.6 4-1.2-1.8-2.2-3-3.6-4C27.8 4 28.8 2.8 30 1Z"/>
+</svg>
